@@ -3166,7 +3166,8 @@
   "lead_dreamboard",
   "lead_recap",
   "lead_faq",
-  "welcome_hi"
+  "welcome_hi",
+  "lead_board_open"
  ],
  "inviterClipTypes": [
   "welcome_sent"
@@ -3174,7 +3175,7 @@
  "voice": "avocado_v2:MAI_03",
  "rendered": "2026-11-28",
  "counts": {
-  "nameClips": 21924,
+  "nameClips": 25056,
   "inviterClips": 24
  }
 }
